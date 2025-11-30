@@ -1,0 +1,81 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+# ---- Virtual Environments ----
+env/
+venv/
+.venv/
+ENV/
+*.env
+*.venv
+*env*/
+
+# If you have environment variables file
+.env
+.env.*
+
+
+# ---- Flask Specific ----
+instance/
+*.db
+*.sqlite3
+*.sqlite
+*.log
+
+# ---- Bytecode + Cache ----
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.cache/
+
+# ---- Build / Dist ----
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- OS Generated ----
+.DS_Store
+Thumbs.db
+
+# ---- Testing ----
+.coverage
+htmlcov/
+.tox/
+
+# ---- Pipenv / Poetry ----
+Pipfile.lock
+poetry.lock
+
+# ---- Logs ----
+logs/
+*.log
+
+# ---- Misc ----
+tmp/
+uploads/
+# Google OAuth Files
+credentials.json
+token.json
+youtube-oauth2.json
+youtube_creds.json
+youtube-oauth2.json
+
+# Large files
+*.wav
+*.mp4
+*.mov
+*.zip
+*.exe
